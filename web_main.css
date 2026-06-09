@@ -1,0 +1,443 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 40px;
+}
+
+header button{
+    margin-left: 2%;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    gap: 10px;
+}
+
+#logo_img{
+    width: 10%;
+    height: auto;
+}
+
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover{
+    color: red;
+}
+
+header button{
+    padding: 8px 18px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover{
+    background-color: darkred;
+}
+
+/* home pannel */
+#home{
+    padding: 15px 5px;
+    display: flex;
+    height: 700px;
+    background-image: url('gym_background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+#home_info{
+    padding: 3%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+#home_info h2{
+    margin: 1%;
+    color: orange;
+}
+
+#home_info h1{
+    color: orange;
+    font-size: 5em;
+}
+
+#home_info p{
+    margin: 1%;
+    color: rgb(177, 172, 172);
+    line-height: 1.6;
+}
+
+#home_info button{
+    width: 30%;
+    height: 7%;
+    font-size: 1.3em;
+    border: none;
+    background-color: red;
+    border-radius: 5px;
+    margin-top: 3%;
+    cursor: pointer;
+    transition: 0.3s;
+    color: white;
+}
+
+#home_info button:hover{
+    background-color: darkred;
+    color: rgb(228, 173, 152);
+}
+
+/* about pannel */
+#about{
+    display: flex;
+    height: 700px;
+    background-image: url('about_background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#about_left{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about_left img{
+    width: 400px;
+    height: 400px;
+    border-radius: 200px;
+}
+
+#about_right{
+    padding: 1%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+#about_right h2{
+    color: orange;
+}
+
+#about_right h1{
+    font-size: 4em;
+}
+
+.about_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.about_container div{
+    padding: 2%;
+    width: 50%;
+    height: 100%;
+}
+
+.about_container div img{
+    width: 100px;
+    height: 70px;
+    filter: brightness(0) invert(1);
+}
+
+/* service pannel */
+#service{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background-image: url('service_bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+}
+
+.service_container{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+.service_container div{
+    width: 100%;
+    border-radius: 10px;
+    background-color: #1a1a1a;
+    padding: 2%;
+    margin-left: 2px;
+    margin-right: 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.service_container div img{
+    width: 150px;
+    height: 150px;
+    filter: brightness(0) invert(1);
+}
+
+/* contact pannel */
+#contact{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact_container{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+#contact_container div{
+    margin: 10px 5px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact_container div img{
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+#contact_container div h4{
+    color: orange;
+    margin: 2px;
+}
+
+#contact_container div p{
+    color: rgb(160, 160, 58);
+}
+
+/* login popup pannel */
+.popup{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+}
+
+/* popup box */
+.popup_content{
+    padding: 30px 25px;
+    width: 320px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-radius: 15px;
+
+    background: rgba(25,25,25,0.85);
+    backdrop-filter: blur(15px);
+
+    color: white;
+
+    box-shadow: 0 0 20px rgba(255,0,0,0.3);
+}
+
+/* title */
+.popup_content h2{
+    margin-bottom: 15px;
+    color: orange;
+}
+
+/* input fields */
+.popup_content form input{
+    width: 100%;
+    padding: 10px;
+
+    margin: 8px 0;
+
+    border: none;
+    border-radius: 5px;
+
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+/* input focus */
+.popup_content form input:focus{
+    outline: none;
+    border: 1px solid red;
+}
+
+.popup_content form hr{
+    height: 2px;
+    background-color: red;
+    border: none;
+}
+
+/* login button */
+.popup_content form button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: red;
+    color: white;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.popup_content form button:hover{
+    background: darkred;
+    transform: scale(1.03);
+}
+
+.popup_content form div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.popup_content form p{
+    margin-top: 8px;
+    font-size: 0.9em;
+}
+
+.popup_content form p:hover{
+    color: orange;
+    cursor: pointer;
+}
+
+
+/* registeration page */
+.register_page_content {
+    width: 40%;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #1e1e1e;
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(255, 112, 112, 0.6);
+    font-family: Arial, sans-serif;
+}
+
+.register_page_content h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ff4d4d;
+}
+
+.register_page_content label {
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.register_page_content input[type="text"],
+.register_page_content input[type="email"],
+.register_page_content input[type="tel"],
+.register_page_content input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background: #2c2c2c;
+    color: #fff;
+    outline: none;
+}
+
+.register_page_content input:focus {
+    border: 1px solid #ff4d4d;
+}
+
+.register_page_content input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+.register_page_content hr {
+    border: 0;
+    height: 1px;
+    background: #444;
+    margin: 15px 0;
+}
+
+.register_page_content button {
+    width: 100%;
+    padding: 10px;
+    background: #ff4d4d;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn{
+    display: flex;
+    justify-content: space-between;
+    gap: 10%;
+}
+
+.register_page_content button:hover {
+    background: #e60000;
+}

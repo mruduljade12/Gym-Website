@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 40px;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    gap: 10px;
+}
+
+#logo_img{
+    width: 10%;
+    height: auto;
+}
+
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover{
+    color: red;
+}
+
+/* product reference banner */
+#product_banner{
+    margin: 5px;
+    padding: 5px;
+    display: block;
+    align-items: center;
+    border: 2px solid red;
+    width: 99%;
+    height: 30%;
+}
+
+#banner_content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: red;
+}
+
+/* monthly release */
+#monthly_release{
+    box-shadow: 0 0 20px rgba(92, 72, 71, 0.5);
+    padding: 5px;
+    margin: 25px 5px;
+    border: 2px solid red;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 99%;
+    height: 400px;
+}
+
+#monthly_content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 90%;
+}
+
+#monthly_content div{
+    height: 80%;
+    width: 70%;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#monthly_content div img{
+    width: 100%;
+    height: 80%;
+}
+
+/* products */
+#product{
+    box-shadow: 0 0 20px rgba(92, 72, 71, 0.5);
+    padding: 5px;
+    margin: 25px 5px;
+    border: 2px solid red;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 99%;
+    height: 400px;
+}
+
+#product_content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    height: 90%;
+}
+
+#product_content div{
+    height: 80%;
+    width: 70%;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#product_content div img{
+    width: 100%;
+    height: 80%;
+}
